@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: retried-payment
+expected_outcome: |
+  A direct fix, such as a unique request ID the server checks. No large pattern is introduced.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: stock-fails-after-payment
+expected_outcome: |
+  Compensating updates are considered, with a finite list of failure cases and a warning that this is not a true transaction.

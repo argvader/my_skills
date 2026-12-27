@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: busy-catalog
+expected_outcome: |
+  Cache aside, with expiry chosen for catalog data. CQRS is at most a rejected option.

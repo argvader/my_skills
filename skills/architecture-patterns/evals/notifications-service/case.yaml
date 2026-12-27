@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: notifications-service
+expected_outcome: |
+  Start broad and split later unless there is a real sign that a split is needed.
