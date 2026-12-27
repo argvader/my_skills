@@ -14,7 +14,7 @@ Pick the simplest design that solves the problem in front of you. The owner is f
 3. **Read the matching cards** below. Read only those that fit.
 4. **Compare at least two options**, counting the plain one. Say what each makes worse.
 5. **Recommend one** and name the sign in this project that justifies it.
-6. **Record the decision** using the format below. If a security or privacy issue appears, stop and ask.
+6. **Record the decision** using the format below. If the design raises a security or privacy issue, or needs data deleted or money spent, stop and ask.
 
 ## Which card to read
 

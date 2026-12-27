@@ -19,11 +19,11 @@ Judge the work against V1 to V10 in `RULES.md`. These are normally already in yo
 
 | Level | Use for |
 |---|---|
-| **Stop** | V10, or a security or privacy issue. Needs a person |
+| **Stop** | V10, a security or privacy issue, deleting data, or spending money. Needs a person |
 | **Fix** | Will cost simplicity, correctness or adaptability soon |
 | **Consider** | A better option exists, but this one is acceptable |
 
-Speed of delivery is valued over polish (V2), so don't hold up a sound change for style. Leave out anything a linter already catches. Never ask for test-first development, but do ask for a test when a risky behavior has none.
+Speed of delivery is valued over polish (V2), so don't hold up a sound change for style. Leave out anything a linter already catches. Expect tests with new behavior (V7). A bug fix needs a test that failed before the fix and passes after it. For other work, don't ask whether the test came first.
 
 ## Output
 
