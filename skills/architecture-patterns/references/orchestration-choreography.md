@@ -4,8 +4,8 @@
 
 | | Choreography | Orchestration |
 |---|---|---|
-| Use when | Services can act on their own | The business is highly regulated and needs traceability, or the process has a strict SLA |
-| Why | Services compose freely | One place oversees the process and can make adjustments |
+| Use when | Services can act on their own | The business is highly regulated and needs traceability, the process has a strict SLA, or the workflow has many error and edge cases |
+| Why | Services compose freely | One place oversees the process, handles its errors and edge cases, and can make adjustments |
 | Avoid when | The flow needs a critical audit trail | No sign above applies |
 | Makes worse | Overseeing the whole process | The orchestrator becomes a complexity and process bottleneck as paths and controls are added |
 

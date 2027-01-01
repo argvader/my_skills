@@ -59,4 +59,4 @@ To add a language, follow the Clojure set: one `skills/<language>` with details 
 
 ## Source
 
-Pattern cards record the owner's own opinions. Chapter references point to *Software Architecture Patterns, Antipatterns, and Pitfalls* by Mark Richards, Neal Ford and Raju Gandhi (O'Reilly, 2026).
+Pattern cards record the owner's own opinions. `pattern-inventory.md` summarizes the book's. Chapter references point to *Software Architecture Patterns, Antipatterns, and Pitfalls* by Mark Richards, Neal Ford and Raju Gandhi (O'Reilly, 2026).

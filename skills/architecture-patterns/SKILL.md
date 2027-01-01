@@ -29,7 +29,7 @@ Pick the simplest design that solves the problem in front of you. The owner is f
 | Web, mobile, wearable or other clients need different things | [backend-for-frontend](references/backend-for-frontend.md) |
 | Splitting, merging or counting services | [service-boundaries](references/service-boundaries.md) |
 
-If no card fits, say so and solve the problem directly. Don't stretch a card to cover it.
+If no card fits, or you are evaluating an existing design, read the [pattern inventory](references/pattern-inventory.md). It lists the book's pros and cons for 33 patterns, antipatterns and pitfalls, by decision and by capability. Cards win where they disagree with it. If nothing there fits either, say so and solve the problem directly. Don't stretch a pattern to cover it.
 
 ## Decision format
 
